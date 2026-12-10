@@ -1,6 +1,6 @@
 Joined Github **6** years ago.
 
-Since then I pushed **2983** commits, opened **72** issues, submitted **316** pull requests, received **0** stars across **22** personal projects and contributed to **22** public repositories.
+Since then I pushed **2983** commits, opened **72** issues, submitted **316** pull requests, received **0** stars across **22** personal projects and contributed to **21** public repositories.
 
 Top 8 most used languages across my repositories:
 
